@@ -11,3 +11,6 @@
 
 Установка bumblebee и primus (Необходимо для Nvidia Optimus систем)
 >apt-get install bumblebee-nvidia primus
+
+Ссылки:
+https://wiki.debian.org/NvidiaGraphicsDrivers
